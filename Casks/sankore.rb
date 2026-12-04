@@ -1,6 +1,6 @@
 cask "sankore" do
-  version "1.3"
-  sha256 "1b54b69ea89b35329cd1f6722232e17545c48a3c0abe2a29ad3c806cc79d4675"
+  version "1.4"
+  sha256 "7e41a4bfc5f81cfba87fee960262b18160d9ab5b97386da42042190557a66add"
 
   url "https://dl.sankoreapp.com/Sankore-#{version}.dmg"
   name "Sankore"
@@ -14,7 +14,7 @@ cask "sankore" do
     end
   end
 
-  depends_on macos: :big_sur
+  depends_on macos: :sequoia
 
   app "Sankore.app"
 
